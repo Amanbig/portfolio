@@ -42,7 +42,9 @@ export default function Navbar() {
     >
       <nav className="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
         <a href="#" className="font-mono text-sm font-semibold text-white">
-          amanpreet<span className="text-accent">~</span>
+          aman<span className="text-zinc-600">@</span>dev<span className="text-zinc-600">:</span>
+          <span className="text-accent">~$</span>
+          <span className="cursor-blink" aria-hidden />
         </a>
 
         <ul className="hidden md:flex items-center gap-1">

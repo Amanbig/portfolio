@@ -43,10 +43,17 @@ function ProjectCard({ project }: { project: Project }) {
     >
       <div className="flex items-start justify-between gap-4">
         <div>
-          <h3 className="text-xl font-semibold text-white">{project.name}</h3>
+          <div className="flex items-center gap-2">
+            <h3 className="text-xl font-semibold text-white">{project.name}</h3>
+            {project.pinned && (
+              <span className="font-mono text-[10px] uppercase tracking-wider text-accent border border-accent/30 rounded px-1.5 py-0.5">
+                pinned
+              </span>
+            )}
+          </div>
           <p className="mt-1 text-sm text-accent">{project.headline}</p>
         </div>
-        {project.stars !== undefined && (
+        {project.stars !== undefined && project.stars > 0 && (
           <span className="shrink-0 font-mono text-xs text-zinc-400 border border-zinc-800 rounded-full px-2.5 py-1">
             ★ {project.stars}
           </span>
@@ -130,7 +137,7 @@ export default function ProjectShowcase() {
         <SectionHeading
           command="ls ./projects"
           title="Selected work"
-          subtitle="Open-source tools, ML platforms and contributions I've built and shipped."
+          subtitle="Open-source tools, AI systems and contributions I've built, shipped and maintained."
         />
 
         <div className="flex flex-wrap gap-2 mb-8" role="tablist" aria-label="Filter projects">

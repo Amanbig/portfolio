@@ -23,6 +23,28 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    id: "friday",
+    name: "friday",
+    title: "friday",
+    headline: "Voice-Controlled AI Desktop Assistant, Iron Man Style",
+    description:
+      "Say \"Friday\", give a command, and it acts on your machine — opening apps, running commands, reading your screen, and managing files.",
+    category: "AI & LLM",
+    tags: ["python", "voice-ai", "faster-whisper", "kokoro-tts", "ollama", "pyside6", "ai-agent"],
+    language: "Python",
+    languageColor: "#3572A5",
+    pinned: true,
+    featured: true,
+    githubUrl: "https://github.com/Amanbig/friday",
+    date: "Dec 2026",
+    permissions: "-rwxr-xr-x",
+    highlights: [
+      "Wake-word activation with faster-whisper speech recognition",
+      "Function-calling agent that executes real machine actions",
+      "Kokoro/Piper TTS with a PySide6 + QML desktop interface"
+    ]
+  },
+  {
     id: "phantomops",
     name: "PhantomOps",
     title: "PhantomOps",
@@ -32,7 +54,7 @@ export const projects: Project[] = [
     tags: ["go", "kubernetes", "docker", "nomad", "prometheus", "loki", "incident-response"],
     language: "Go",
     languageColor: "#00ADD8",
-    stars: 2,
+    stars: 3,
     forks: 0,
     pinned: true,
     featured: true,
@@ -56,7 +78,7 @@ export const projects: Project[] = [
     tags: ["typescript", "go", "react", "codemirror", "ssh", "sftp", "snapcraft"],
     language: "TypeScript",
     languageColor: "#3178C6",
-    stars: 5,
+    stars: 6,
     forks: 1,
     pinned: true,
     featured: true,
@@ -83,7 +105,7 @@ export const projects: Project[] = [
     tags: ["javascript", "go", "docker", "podman", "compose", "containers", "snapcraft"],
     language: "JavaScript",
     languageColor: "#F7DF1E",
-    stars: 5,
+    stars: 6,
     forks: 0,
     pinned: true,
     featured: true,
@@ -125,6 +147,32 @@ export const projects: Project[] = [
       "Official Kubernetes mutating webhook injector (manup-k8s)",
       "Environment isolation & RBAC team access control",
       "Automated secret injection for container workloads"
+    ]
+  },
+  {
+    id: "mcpify",
+    name: "mcpify",
+    title: "mcpify",
+    headline: "Turn Any REST API into an MCP Server in One Command",
+    description: "Point mcpify at an OpenAPI spec and every endpoint becomes a tool your AI agent (Claude, Cursor, Windsurf) can call — no glue code, no per-endpoint wrappers.",
+    category: "AI & LLM",
+    tags: ["python", "mcp", "openapi", "ai-agents", "claude", "pypi"],
+    language: "Python",
+    languageColor: "#3572A5",
+    stars: 5,
+    forks: 0,
+    pinned: true,
+    featured: true,
+    githubUrl: "https://github.com/Amanbig/mcpify",
+    liveUrl: "https://pypi.org/project/mcpify/",
+    liveLabel: "PyPI Package",
+    installCmd: "pip install mcpify",
+    date: "Jun 2026",
+    permissions: "-rwxr-xr-x",
+    highlights: [
+      "OpenAPI spec in → fully working MCP server out",
+      "Every endpoint exposed as an agent-callable tool",
+      "Published on Python Package Index (PyPI)"
     ]
   },
   {
@@ -182,6 +230,29 @@ export const projects: Project[] = [
     ]
   },
   {
+    id: "forge-gpt",
+    name: "forge-gpt",
+    title: "forge-gpt",
+    headline: "GPT & Modern LLMs Implemented From Scratch in PyTorch",
+    description: "Modular, step-by-step implementation of GPT and modern LLMs from scratch — featuring RoPE, RMSNorm, SwiGLU, GQA, KV-Cache, unit tests, and an interactive web playground.",
+    category: "AI & LLM",
+    tags: ["python", "pytorch", "llm-from-scratch", "transformers", "rope", "gqa", "kv-cache"],
+    language: "Python",
+    languageColor: "#3572A5",
+    stars: 4,
+    forks: 0,
+    pinned: false,
+    featured: true,
+    githubUrl: "https://github.com/Amanbig/forge-gpt",
+    date: "Aug 2026",
+    permissions: "-rwxr-xr-x",
+    highlights: [
+      "RoPE, RMSNorm, SwiGLU & Grouped-Query Attention from first principles",
+      "KV-Cache inference with unit test coverage",
+      "Interactive web playground for text generation"
+    ]
+  },
+  {
     id: "haystack-core",
     name: "haystack",
     title: "deepset-ai / haystack",
@@ -205,6 +276,29 @@ export const projects: Project[] = [
     ]
   },
   {
+    id: "fileex",
+    name: "fileEx",
+    title: "fileEx",
+    headline: "Fast Cross-Platform Desktop File Explorer",
+    description: "A fast, lightweight, and modern cross-platform desktop file explorer built with Tauri 2, React 19, Rust, and shadcn/ui.",
+    category: "Developer Tools",
+    tags: ["rust", "tauri", "react", "shadcn", "desktop", "file-manager"],
+    language: "TypeScript",
+    languageColor: "#3178C6",
+    stars: 6,
+    forks: 0,
+    pinned: false,
+    featured: false,
+    githubUrl: "https://github.com/Amanbig/fileEx",
+    date: "Nov 2026",
+    permissions: "-rwxr-xr-x",
+    highlights: [
+      "Native-speed filesystem operations via Rust backend",
+      "Linux, macOS & Windows builds from one codebase",
+      "Modern UI with React 19, Tailwind v4 & shadcn/ui"
+    ]
+  },
+  {
     id: "haystack-integrations",
     name: "haystack-integrations",
     title: "deepset-ai / haystack-core-integrations",
@@ -215,7 +309,7 @@ export const projects: Project[] = [
     language: "Python",
     languageColor: "#3572A5",
     pinned: false,
-    featured: true,
+    featured: false,
     githubUrl: "https://github.com/deepset-ai/haystack-core-integrations",
     liveUrl: "https://github.com/deepset-ai/haystack-core-integrations/pulls?q=is%3Apr+author%3AAmanbig",
     liveLabel: "Merged PRs",
@@ -238,19 +332,41 @@ export const projects: Project[] = [
     language: "Rust",
     languageColor: "#DEA584",
     stars: 4,
-    forks: 0,
+    forks: 1,
     pinned: false,
-    featured: true,
+    featured: false,
     githubUrl: "https://github.com/Amanbig/ChatMe",
     liveUrl: "https://github.com/Amanbig/ChatMe/releases",
     liveLabel: "Releases",
-    installCmd: "cargo install --path .",
     date: "Jul 2026",
     permissions: "-rwxr-xr-x",
     highlights: [
       "Local & cloud voice pipeline with low latency synthesis",
       "Multi-agent reasoning loops with tool execution",
       "Ultra-compact native memory footprint via Rust + Tauri"
+    ]
+  },
+  {
+    id: "forgevlm",
+    name: "ForgeVLM",
+    title: "ForgeVLM",
+    headline: "Vision-Language Models From Scratch, Zero Black Boxes",
+    description: "A from-scratch, zero-black-box curriculum for understanding modern Vision-Language Models, video understanding, and multimodal generation.",
+    category: "AI & LLM",
+    tags: ["python", "pytorch", "vlm", "vision-transformer", "multimodal", "from-scratch"],
+    language: "Python",
+    languageColor: "#3572A5",
+    stars: 2,
+    forks: 0,
+    pinned: false,
+    featured: false,
+    githubUrl: "https://github.com/Amanbig/ForgeVLM",
+    date: "Sep 2026",
+    permissions: "-rwxr-xr-x",
+    highlights: [
+      "Vision transformers & attention mechanisms built step-by-step",
+      "Video understanding and multimodal generation modules",
+      "Educational, fully transparent implementations"
     ]
   },
   {
@@ -263,8 +379,10 @@ export const projects: Project[] = [
     tags: ["python", "fastapi", "grafana", "docker", "machine-learning"],
     language: "Python",
     languageColor: "#3572A5",
+    stars: 3,
+    forks: 0,
     pinned: false,
-    featured: true,
+    featured: false,
     githubUrl: "https://github.com/Amanbig/MLCore",
     liveUrl: "https://hub.docker.com/r/procoder588/mlcore",
     liveLabel: "Docker Hub",
@@ -287,6 +405,8 @@ export const projects: Project[] = [
     tags: ["node", "cli", "typescript", "mongodb", "postgres", "npm"],
     language: "TypeScript",
     languageColor: "#3178C6",
+    stars: 4,
+    forks: 0,
     pinned: false,
     featured: false,
     githubUrl: "https://github.com/Amanbig/backTool",

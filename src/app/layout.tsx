@@ -7,10 +7,11 @@ const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 const jetbrainsMono = JetBrains_Mono({ subsets: ["latin"], variable: "--font-jetbrains" });
 
 export const metadata: Metadata = {
-  title: "Amanpreet Singh | Backend Engineer",
+  title: "Amanpreet Singh | AI & Infrastructure Engineer",
   description:
-    "Backend engineer building scalable systems, RAG pipelines and developer tooling with FastAPI, Python, Go and TypeScript.",
-  keywords: "backend engineer, fastapi, python, rag, open source, developer tools, portfolio",
+    "AI & infrastructure engineer and open-source maintainer building developer tools, infrastructure software, and AI systems with Python, Go and TypeScript.",
+  keywords:
+    "ai engineer, infrastructure engineer, developer tools, open source, llm, rag, fastapi, python, go, typescript, portfolio",
   authors: [{ name: "Amanpreet Singh" }],
   creator: "Amanpreet Singh",
 };

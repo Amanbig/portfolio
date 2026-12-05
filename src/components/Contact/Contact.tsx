@@ -3,7 +3,7 @@ import { useState, type ChangeEvent, type FormEvent } from "react";
 import SectionHeading from "@/components/SectionHeading";
 
 const links = [
-  { label: "Email", value: "amanpreetsinghjhiwant@gmail.com", href: "mailto:amanpreetsinghjhiwant7@gmail.com" },
+  { label: "Email", value: "amanpreetsinghjhiwant7@gmail.com", href: "mailto:amanpreetsinghjhiwant7@gmail.com" },
   { label: "GitHub", value: "github.com/Amanbig", href: "https://github.com/Amanbig" },
   {
     label: "LinkedIn",
@@ -47,8 +47,8 @@ export default function Contact() {
       <div className="max-w-6xl mx-auto px-6">
         <SectionHeading
           command="./contact.sh"
-          title="Let's work together"
-          subtitle="Open to backend and full-stack roles, freelance work and open-source collaboration."
+          title="Let's build something"
+          subtitle="Interested in collaborating on AI systems, developer infrastructure, security tooling or open-source projects."
         />
 
         <div className="grid md:grid-cols-2 gap-12">
@@ -69,6 +69,10 @@ export default function Contact() {
             <li>
               <p className="font-mono text-xs text-zinc-500 mb-1">Discord</p>
               <span className="text-zinc-200">phibi2662</span>
+            </li>
+            <li>
+              <p className="font-mono text-xs text-zinc-500 mb-1">Location</p>
+              <span className="text-zinc-200">Chandigarh, India</span>
             </li>
           </ul>
 
