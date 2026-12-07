@@ -22,7 +22,6 @@ export default function Footer() {
             </a>
           ))}
         </div>
-        <p className="font-mono text-xs">Built with Next.js, Tailwind CSS &amp; Motion</p>
       </div>
     </footer>
   );

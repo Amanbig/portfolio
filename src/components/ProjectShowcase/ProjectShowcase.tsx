@@ -2,6 +2,7 @@
 
 import { useMemo, useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
+import ExternalLinkIcon from "@/components/ExternalLinkIcon";
 import SectionHeading from "@/components/SectionHeading";
 import { projects, type Project } from "@/data/projects";
 
@@ -100,18 +101,20 @@ function ProjectCard({ project }: { project: Project }) {
               href={project.liveUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="text-zinc-300 hover:text-accent transition-colors"
+              className="inline-flex items-center gap-1 text-zinc-300 hover:text-accent transition-colors"
             >
-              {project.liveLabel ?? "Live"} ↗
+              {project.liveLabel ?? "Live"}
+              <ExternalLinkIcon className="w-3.5 h-3.5" />
             </a>
           )}
           <a
             href={project.githubUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="text-zinc-300 hover:text-accent transition-colors"
+            className="inline-flex items-center gap-1 text-zinc-300 hover:text-accent transition-colors"
           >
-            GitHub ↗
+            GitHub
+            <ExternalLinkIcon className="w-3.5 h-3.5" />
           </a>
         </div>
       </div>
@@ -121,15 +124,10 @@ function ProjectCard({ project }: { project: Project }) {
 
 export default function ProjectShowcase() {
   const [filter, setFilter] = useState<Filter>("All");
-  const [showAll, setShowAll] = useState(false);
-
   const visible = useMemo(() => {
-    const list = filter === "All" ? projects : projects.filter((p) => p.category === filter);
-    if (filter === "All" && !showAll) return list.filter((p) => p.featured);
-    return list;
-  }, [filter, showAll]);
-
-  const hiddenCount = projects.length - projects.filter((p) => p.featured).length;
+    if (filter === "All") return projects.filter((p) => p.featured).slice(0, 6);
+    return projects.filter((p) => p.category === filter);
+  }, [filter]);
 
   return (
     <section id="projects" className="py-24 border-t border-zinc-900">
@@ -167,17 +165,17 @@ export default function ProjectShowcase() {
           </AnimatePresence>
         </div>
 
-        {filter === "All" && hiddenCount > 0 && (
-          <div className="mt-10 text-center">
-            <button
-              type="button"
-              onClick={() => setShowAll((s) => !s)}
-              className="px-5 py-2.5 rounded-md border border-zinc-700 text-zinc-200 hover:border-accent hover:text-accent transition-colors text-sm"
-            >
-              {showAll ? "Show fewer" : `Show ${hiddenCount} more`}
-            </button>
-          </div>
-        )}
+        <div className="mt-10 text-center">
+          <a
+            href="https://github.com/Amanbig?tab=repositories"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-md border border-zinc-700 text-zinc-200 hover:border-accent hover:text-accent transition-colors text-sm"
+          >
+            Explore GitHub repositories
+            <ExternalLinkIcon />
+          </a>
+        </div>
       </div>
     </section>
   );

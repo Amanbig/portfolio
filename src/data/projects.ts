@@ -26,7 +26,7 @@ export const projects: Project[] = [
     id: "friday",
     name: "friday",
     title: "friday",
-    headline: "Voice-Controlled AI Desktop Assistant, Iron Man Style",
+    headline: "Voice-Controlled AI Desktop Assistant",
     description:
       "Say \"Friday\", give a command, and it acts on your machine — opening apps, running commands, reading your screen, and managing files.",
     category: "AI & LLM",
@@ -49,7 +49,7 @@ export const projects: Project[] = [
     name: "PhantomOps",
     title: "PhantomOps",
     headline: "Autonomous Multi-Cloud Incident Correlator & Root Cause Engine",
-    description: "Connects to Docker, Kubernetes, Nomad, Prometheus, Loki and SSH hosts, correlates observability streams into incident timelines, and proposes precise root causes.",
+    description: "Connects to Docker, Kubernetes, Nomad, Prometheus, Loki and SSH hosts to correlate observability streams into incident timelines and surface suspected root causes.",
     category: "DevOps & Systems",
     tags: ["go", "kubernetes", "docker", "nomad", "prometheus", "loki", "incident-response"],
     language: "Go",
@@ -72,7 +72,7 @@ export const projects: Project[] = [
     id: "termlet",
     name: "termlet",
     title: "termlet",
-    headline: "Fast Desktop SSH Client with Built-in SFTP & Code Editor",
+    headline: "Desktop SSH Client with Built-in SFTP & Code Editor",
     description: "Cross-platform desktop SSH client with a built-in SFTP file browser, remote CodeMirror code editor, and port forwarding manager for remote server management.",
     category: "DevOps & Systems",
     tags: ["typescript", "go", "react", "codemirror", "ssh", "sftp", "snapcraft"],
@@ -99,8 +99,8 @@ export const projects: Project[] = [
     id: "dockit",
     name: "dockit",
     title: "dockit",
-    headline: "Modern Desktop Container Management for Docker & Podman",
-    description: "Modern desktop container management app supporting Docker and Podman simultaneously with unified abstractions, staged Compose testing, and multi-registry exploration.",
+    headline: "Container and Podman Management Desktop App",
+    description: "Desktop app for managing Docker and Podman engines, Compose workloads, and container-image registries.",
     category: "DevOps & Systems",
     tags: ["javascript", "go", "docker", "podman", "compose", "containers", "snapcraft"],
     language: "JavaScript",
@@ -127,7 +127,7 @@ export const projects: Project[] = [
     name: "ManUp",
     title: "ManUp",
     headline: "Self-Hosted Secrets Management Platform & K8s Injector",
-    description: "Open-source, self-hosted Secrets Management platform designed to securely store, manage, and orchestrate environment secrets across teams and environments.",
+    description: "Open-source, self-hosted secrets management platform for organizing and accessing environment secrets across teams and environments.",
     category: "DevOps & Systems",
     tags: ["typescript", "secrets", "security", "cryptography", "kubernetes", "docker"],
     language: "TypeScript",
@@ -139,11 +139,11 @@ export const projects: Project[] = [
     githubUrl: "https://github.com/Amanbig/ManUp",
     liveUrl: "https://amanbig.github.io/ManUp/",
     liveLabel: "Docs & Demo",
-    installCmd: "docker pull procoder588/manup-injector",
+    installCmd: "docker pull procoder588/manup:latest",
     date: "Nov 2026",
     permissions: "-rwxr-xr-x",
     highlights: [
-      "Zero-knowledge encrypted secret storage vault",
+      "Encrypted secret storage vault",
       "Official Kubernetes mutating webhook injector (manup-k8s)",
       "Environment isolation & RBAC team access control",
       "Automated secret injection for container workloads"
@@ -154,7 +154,7 @@ export const projects: Project[] = [
     name: "mcpify",
     title: "mcpify",
     headline: "Turn Any REST API into an MCP Server in One Command",
-    description: "Point mcpify at an OpenAPI spec and every endpoint becomes a tool your AI agent (Claude, Cursor, Windsurf) can call — no glue code, no per-endpoint wrappers.",
+    description: "Point mcpify at an OpenAPI spec to expose its endpoints as tools that AI agents such as Claude, Cursor, and Windsurf can call.",
     category: "AI & LLM",
     tags: ["python", "mcp", "openapi", "ai-agents", "claude", "pypi"],
     language: "Python",
@@ -180,7 +180,7 @@ export const projects: Project[] = [
     name: "DevOrch",
     title: "DevOrch",
     headline: "Terminal-Native Multi-Provider AI Developer Assistant",
-    description: "Terminal-native, multi-provider intelligent assistant that plans, executes, and tracks developer tasks with git workflow integration, similar to Claude Code and Gemini CLI.",
+    description: "Terminal-native, multi-provider developer assistant that plans, executes, and tracks tasks with Git workflow integration.",
     category: "AI & LLM",
     tags: ["python", "ai-agent", "cli", "git", "anthropic", "gemini", "pypi"],
     language: "Python",
@@ -207,7 +207,7 @@ export const projects: Project[] = [
     name: "runapi",
     title: "runapi",
     headline: "Next.js-Inspired File-Based Routing Framework for FastAPI",
-    description: "File-based routing framework built on FastAPI for Python backend development. Makes building robust, production APIs as intuitive as creating folders and files.",
+    description: "File-based routing framework built on FastAPI that maps Python files and folders to API routes.",
     category: "Web & API",
     tags: ["python", "fastapi", "folder-routing", "pypi", "framework", "rest-api"],
     language: "Python",
@@ -256,7 +256,7 @@ export const projects: Project[] = [
     id: "haystack-core",
     name: "haystack",
     title: "deepset-ai / haystack",
-    headline: "Core Contributor to Haystack LLM Framework",
+    headline: "Open-Source Contributor to the Haystack LLM Framework",
     description: "Merged upstream pull requests to Haystack core — refactored JSON parser handling, pipeline component deprecation warnings, and documentation.",
     category: "OSS Contributions",
     tags: ["python", "oss", "haystack", "deepset", "llm-pipelines", "rag"],
@@ -272,14 +272,14 @@ export const projects: Project[] = [
     highlights: [
       "Refactored JSON parsing logic for improved error recovery",
       "Pipeline component deprecation lifecycle implementation",
-      "Core contributor to production LLM orchestration framework"
+      "Merged changes into a production LLM orchestration framework"
     ]
   },
   {
     id: "fileex",
     name: "fileEx",
     title: "fileEx",
-    headline: "Fast Cross-Platform Desktop File Explorer",
+    headline: "Cross-Platform Desktop File Explorer",
     description: "A fast, lightweight, and modern cross-platform desktop file explorer built with Tauri 2, React 19, Rust, and shadcn/ui.",
     category: "Developer Tools",
     tags: ["rust", "tauri", "react", "shadcn", "desktop", "file-manager"],
@@ -293,7 +293,7 @@ export const projects: Project[] = [
     date: "Nov 2026",
     permissions: "-rwxr-xr-x",
     highlights: [
-      "Native-speed filesystem operations via Rust backend",
+      "Filesystem operations through a Rust backend",
       "Linux, macOS & Windows builds from one codebase",
       "Modern UI with React 19, Tailwind v4 & shadcn/ui"
     ]
@@ -341,9 +341,9 @@ export const projects: Project[] = [
     date: "Jul 2026",
     permissions: "-rwxr-xr-x",
     highlights: [
-      "Local & cloud voice pipeline with low latency synthesis",
+      "Local and cloud voice pipeline with speech synthesis",
       "Multi-agent reasoning loops with tool execution",
-      "Ultra-compact native memory footprint via Rust + Tauri"
+      "Native desktop application built with Rust and Tauri"
     ]
   },
   {
@@ -399,8 +399,8 @@ export const projects: Project[] = [
     id: "backtool",
     name: "backTool",
     title: "backTool",
-    headline: "Interactive Node.js Backend Scaffolding CLI & Web UI",
-    description: "Generate production-grade Node.js backends with MongoDB/PostgreSQL, authentication, and visual configuration in seconds.",
+    headline: "Node.js Backend Scaffolding CLI & Web UI",
+    description: "Generate Node.js backend starter projects with MongoDB or PostgreSQL, authentication, and visual configuration.",
     category: "Developer Tools",
     tags: ["node", "cli", "typescript", "mongodb", "postgres", "npm"],
     language: "TypeScript",

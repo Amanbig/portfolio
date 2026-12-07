@@ -1,6 +1,7 @@
 "use client";
 import { motion } from "motion/react";
 import SectionHeading from "@/components/SectionHeading";
+import githubStats from "@/data/github-stats.json";
 
 const highlights = [
   {
@@ -17,7 +18,7 @@ const highlights = [
   },
   {
     title: "Open Source Maintainer",
-    desc: "88 public repositories; merged PRs in deepset-ai/haystack and haystack-core-integrations.",
+    desc: `${githubStats.stars} stars across ${githubStats.repositories} original repositories — building, shipping, and maintaining tools for the community.`,
   },
 ];
 
@@ -49,17 +50,12 @@ export default function About() {
               software, and AI systems — from low-level implementations to usable applications.
             </p>
             <p>
-              I&apos;ve engineered RAG systems for government clients (JAC, NDMC), shipped ride-sharing and event
-              platforms, and currently architect backends at Code Samdevx. In open source, I maintain{" "}
-              <span className="text-zinc-200">88 public repositories</span> — including{" "}
-              <a href="https://github.com/Amanbig/PhantomOps" target="_blank" rel="noopener noreferrer" className="text-zinc-200 hover:text-accent">PhantomOps</a>,{" "}
-              <a href="https://github.com/Amanbig/dockit" target="_blank" rel="noopener noreferrer" className="text-zinc-200 hover:text-accent">dockit</a>,{" "}
-              <a href="https://github.com/Amanbig/termlet" target="_blank" rel="noopener noreferrer" className="text-zinc-200 hover:text-accent">termlet</a>,{" "}
-              <a href="https://github.com/Amanbig/ManUp" target="_blank" rel="noopener noreferrer" className="text-zinc-200 hover:text-accent">ManUp</a>,{" "}
-              <a href="https://github.com/Amanbig/mcpify" target="_blank" rel="noopener noreferrer" className="text-zinc-200 hover:text-accent">mcpify</a> and{" "}
-              <a href="https://github.com/Amanbig/runapi" target="_blank" rel="noopener noreferrer" className="text-zinc-200 hover:text-accent">runapi</a>{" "}
-              — and contribute to{" "}
-              <a href="https://github.com/deepset-ai/haystack" target="_blank" rel="noopener noreferrer" className="text-zinc-200 hover:text-accent">deepset-ai/haystack</a>.
+              I&apos;ve shipped desktop apps like <span className="text-zinc-200">dockit</span> and{" "}
+              <span className="text-zinc-200">termlet</span>, built secrets management with{" "}
+              <span className="text-zinc-200">ManUp</span>, created AI tooling like{" "}
+              <span className="text-zinc-200">mcpify</span> and <span className="text-zinc-200">DevOrch</span>, and
+              contributed to <span className="text-zinc-200">deepset-ai/haystack</span>. Across {githubStats.repositories} original
+              repositories — <span className="text-accent">{githubStats.stars} stars</span> and growing.
             </p>
             <p>
               I enjoy building systems that continue to work long after the first release: keep them simple before
@@ -72,10 +68,10 @@ export default function About() {
                 cat currently-exploring.txt
               </p>
               <ul className="grid sm:grid-cols-2 gap-x-6 gap-y-2 text-base">
-                {exploring.map((i) => (
-                  <li key={i} className="flex items-center gap-2">
+                {exploring.map((item) => (
+                  <li key={item} className="flex items-center gap-2">
                     <span className="text-accent font-mono">›</span>
-                    <span className="text-zinc-300">{i}</span>
+                    <span className="text-zinc-300">{item}</span>
                   </li>
                 ))}
               </ul>

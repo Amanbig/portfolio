@@ -1,16 +1,17 @@
 "use client";
 import { useEffect, useState } from "react";
 import { motion } from "motion/react";
+import ExternalLinkIcon from "@/components/ExternalLinkIcon";
+import githubStats from "@/data/github-stats.json";
 
 const metrics = [
-  { value: "88", label: "Public GitHub repos" },
+  { value: githubStats.stars.toLocaleString(), label: "Stars on original work" },
+  { value: githubStats.repositories.toLocaleString(), label: "Original repositories" },
   { value: "3+", label: "Years building" },
-  { value: "350+", label: "Docker pulls (MLCore)" },
-  { value: "1k+", label: "PyPI downloads (runapi)" },
+  { value: "4", label: "Published packages" },
 ];
 
 const socials = [
-  { label: "GitHub", href: "https://github.com/Amanbig" },
   { label: "LinkedIn", href: "https://www.linkedin.com/in/amanpreet-singh-9a1929211" },
   { label: "Email", href: "mailto:amanpreetsinghjhiwant7@gmail.com" },
 ];
@@ -20,7 +21,10 @@ type TermLine = { kind: "cmd" | "out"; text: string };
 const SCRIPT: { cmd: string; out: string[] }[] = [
   { cmd: "whoami", out: ["amanpreet singh — ai & infrastructure engineer"] },
   { cmd: "cat ~/focus.txt", out: ["developer tools · infrastructure · ai systems"] },
-  { cmd: "gh repo list --limit 4", out: ["friday  mcpify  phantomops  termlet", "(+84 more public repos)"] },
+  {
+    cmd: "gh repo list --limit 4",
+    out: ["friday  mcpify  phantomops  termlet", `(+${Math.max(githubStats.repositories - 4, 0)} more original repositories)`],
+  },
   { cmd: "systemctl status oss-maintenance", out: ["● active — shipping & maintaining open source"] },
 ];
 
@@ -145,7 +149,7 @@ export default function Hero() {
 
             <p className="mt-8 max-w-xl text-lg text-zinc-400 leading-relaxed">
               AI &amp; infrastructure engineer and open-source maintainer — building developer tools, infrastructure
-              software, and AI systems from low-level implementations to usable applications. Core contributor to{" "}
+              software, and AI systems from low-level implementations to usable applications. Open-source contributor to{" "}
               <a
                 href="https://github.com/deepset-ai/haystack"
                 target="_blank"
@@ -165,10 +169,13 @@ export default function Hero() {
                 View projects
               </a>
               <a
-                href="#contact"
-                className="px-6 py-3 rounded-md border border-zinc-700 text-zinc-200 hover:border-zinc-500 transition"
+                href="https://github.com/Amanbig"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 px-6 py-3 rounded-md border border-zinc-700 text-zinc-200 hover:border-zinc-500 transition"
               >
-                Get in touch
+                Explore GitHub
+                <ExternalLinkIcon />
               </a>
               <div className="flex items-center gap-4 ml-1 font-mono text-sm text-zinc-500">
                 {socials.map((s) => (

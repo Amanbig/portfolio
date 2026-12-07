@@ -1,5 +1,6 @@
 "use client";
 import { useEffect, useState } from "react";
+import ExternalLinkIcon from "@/components/ExternalLinkIcon";
 
 const links = [
   { href: "#about", label: "About" },
@@ -103,9 +104,10 @@ export default function Navbar() {
               href="/resume/Amanpreet_s_Resume.pdf"
               target="_blank"
               rel="noopener noreferrer"
-              className="block py-3 text-accent"
+              className="inline-flex items-center gap-1 py-3 text-accent"
             >
-              Resume ↗
+              Resume
+              <ExternalLinkIcon />
             </a>
           </li>
         </ul>
