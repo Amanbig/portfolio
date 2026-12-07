@@ -36,7 +36,7 @@ export default function About() {
       <div className="max-w-6xl mx-auto px-6">
         <SectionHeading command="whoami" title="About me" />
 
-        <div className="grid lg:grid-cols-5 gap-12">
+        <div className="grid grid-cols-1 lg:grid-cols-5 gap-12">
           <motion.div
             initial={{ opacity: 0, y: 12 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -82,7 +82,7 @@ export default function About() {
             </div>
           </motion.div>
 
-          <div className="lg:col-span-2 grid gap-4">
+          <div className="lg:col-span-2 grid grid-cols-1 gap-4">
             {highlights.map((h, i) => (
               <motion.div
                 key={h.title}

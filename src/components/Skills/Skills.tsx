@@ -21,7 +21,7 @@ export default function Skills() {
           subtitle="Technologies I use to build developer tools, infrastructure software and AI systems."
         />
 
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {Object.entries(skillGroups).map(([group, skills], i) => (
             <motion.div
               key={group}

@@ -51,7 +51,7 @@ export default function Contact() {
           subtitle="Interested in collaborating on AI systems, developer infrastructure, security tooling or open-source projects."
         />
 
-        <div className="grid md:grid-cols-2 gap-12">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
           <ul className="space-y-6">
             {links.map((l) => (
               <li key={l.label}>

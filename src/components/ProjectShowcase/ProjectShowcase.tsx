@@ -39,7 +39,7 @@ function ProjectCard({ project }: { project: Project }) {
       animate={{ opacity: 1, y: 0 }}
       exit={{ opacity: 0, scale: 0.98 }}
       transition={{ duration: 0.25 }}
-      className="group flex flex-col rounded-xl border border-zinc-800 bg-zinc-900/40 p-6 hover:border-zinc-600 transition-colors"
+      className="group flex flex-col rounded-xl border border-zinc-800 bg-zinc-900/40 p-5 sm:p-6 hover:border-zinc-600 transition-colors"
     >
       <div className="flex items-start justify-between gap-4">
         <div>
@@ -73,7 +73,7 @@ function ProjectCard({ project }: { project: Project }) {
 
       {project.installCmd && (
         <div className="mt-5 flex items-center justify-between gap-3 rounded-md bg-zinc-950 border border-zinc-800 px-3 py-2 font-mono text-xs text-zinc-300">
-          <code className="truncate">
+          <code className="truncate min-w-0">
             <span className="text-zinc-600">$ </span>
             {project.installCmd}
           </code>
@@ -159,13 +159,13 @@ export default function ProjectShowcase() {
           ))}
         </div>
 
-        <motion.div layout className="grid md:grid-cols-2 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 items-start md:items-stretch">
           <AnimatePresence mode="popLayout">
             {visible.map((p) => (
               <ProjectCard key={p.id} project={p} />
             ))}
           </AnimatePresence>
-        </motion.div>
+        </div>
 
         {filter === "All" && hiddenCount > 0 && (
           <div className="mt-10 text-center">

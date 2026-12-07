@@ -128,7 +128,7 @@ export default function Hero() {
       />
 
       <div className="relative max-w-6xl mx-auto px-6 w-full">
-        <div className="grid lg:grid-cols-2 gap-14 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-14 items-center">
           <motion.div initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}>
             <p className="inline-flex items-center gap-2 font-mono text-xs md:text-sm text-zinc-400 border border-zinc-800 rounded-full px-3 py-1.5 bg-zinc-900/60">
               <span className="w-2 h-2 rounded-full bg-accent animate-pulse" />
